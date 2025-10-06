@@ -8,4 +8,3 @@
 
 ### Breadgit
 new
-git lo
